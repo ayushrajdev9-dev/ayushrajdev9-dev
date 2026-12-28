@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Built by Ayush Rajdev — Founder at A2cloud">
+  <style>
+    .text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #64748B; }
+    .hi { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0F172A; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; fill: #059669; }
+  </style>
+  <line x1="0" y1="12" x2="1200" y2="12" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="4" y="44" class="text">Built and maintained by </text>
+  <text x="150" y="44" class="hi">Ayush Rajdev</text>
+  <text x="242" y="44" class="text">· Founder @ A2cloud</text>
+  <text x="1196" y="44" text-anchor="end" class="mono">CODE  ·  SECURITY  ·  CALISTHENICS</text>
+</svg>
