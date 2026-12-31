@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 186" width="584" height="186" role="img" aria-label="a2llm — BARE-METAL TRANSFORMER">
+  <defs>
+    <linearGradient id="cbg-a2llm-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04070D"/>
+      <stop offset="100%" stop-color="#080E18"/>
+    </linearGradient>
+    <radialGradient id="cglow-a2llm-dark" cx="88%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ctop-a2llm-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cclip-a2llm-dark">
+      <rect width="584" height="186" rx="16"/>
+    </clipPath>
+    <style>
+      .idx { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #A78BFA; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 750; letter-spacing: -0.5px; fill: #F8FAFC; }
+      .sub { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.9px; fill: #64748B; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.8px; fill: #94A3B8; }
+      .chip { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #F8FAFC; }
+      .lang { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #94A3B8; }
+      .arrow { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #A78BFA; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cclip-a2llm-dark)">
+    <rect width="584" height="186" fill="url(#cbg-a2llm-dark)"/>
+    <rect width="584" height="186" fill="url(#cglow-a2llm-dark)"/>
+    <rect x="0" y="0" width="584" height="2" fill="url(#ctop-a2llm-dark)"/>
+    <rect x="0.75" y="0.75" width="582.5" height="184.5" rx="15.25" fill="none" stroke="#1B2A3E" stroke-width="1.5"/>
+
+    <!-- Icon box -->
+    <g transform="translate(28, 26)">
+      <rect width="42" height="42" rx="10" fill="#0D1727" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.1"/>
+      <g transform="translate(9, 9)" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/>
+      </g>
+    </g>
+
+    <!-- Title + Subtitle -->
+    <text x="84" y="45" class="title">a2llm</text>
+    <text x="84" y="63" class="sub">BARE-METAL TRANSFORMER</text>
+
+    <!-- Index + Arrow top-right -->
+    <text x="536" y="40" text-anchor="end" class="idx">03</text>
+    <text x="556" y="41" text-anchor="end" class="arrow">↗</text>
+
+    <!-- Description -->
+    <text x="28" y="102" class="desc">From-scratch decoder-only LLM (34K–14.5M arch)</text>
+    <text x="28" y="122" class="desc">with an int8 C inference engine for ESP32 / S3 / C3.</text>
+
+    <!-- Tag chips + language dot (right-aligned flush to x=556) -->
+    <g transform="translate(0, 144)">
+      <rect x="28" y="0" width="60" height="24" rx="6" fill="#0C1626" stroke="#1D2F45" stroke-width="1"/>
+      <text x="58.0" y="15.5" text-anchor="middle" class="chip">ESP32</text>
+      <rect x="96" y="0" width="68" height="24" rx="6" fill="#0C1626" stroke="#1D2F45" stroke-width="1"/>
+      <text x="129.8" y="15.5" text-anchor="middle" class="chip">TinyML</text>
+      <rect x="172" y="0" width="52" height="24" rx="6" fill="#0C1626" stroke="#1D2F45" stroke-width="1"/>
+      <text x="197.8" y="15.5" text-anchor="middle" class="chip">Int8</text>
+      <circle cx="501" cy="12" r="4.5" fill="#A78BFA"/>
+      <text x="556" y="16" text-anchor="end" class="lang">C / Py</text>
+    </g>
+  </g>
+</svg>
