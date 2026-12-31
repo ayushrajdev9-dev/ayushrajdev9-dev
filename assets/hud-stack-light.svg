@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-label="Technical Arsenal Matrix: Languages, AI &amp; Agent Infra, Security &amp; Ops, Systems &amp; Web">
+  <defs>
+    <style>
+      .cat { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.6px; fill: #0891B2; }
+      .cat-e { fill: #059669; }
+      .cat-v { fill: #7C3AED; }
+      .cat-s { fill: #0284C7; }
+      .pill-bg { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1; }
+      .pill-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #0F172A; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="184" rx="16" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="182.5" rx="15.25" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <line x1="600" y1="20" x2="600" y2="164" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="28" y1="92" x2="1172" y2="92" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="32" y="34" class="cat">01 // LANGUAGES</text>
+  <g transform="translate(32, 48)">
+    <rect width="74" height="28" rx="6" class="pill-bg"/><text x="37" y="18" text-anchor="middle" class="pill-txt">Python</text>
+    <rect x="84" width="48" height="28" rx="6" class="pill-bg"/><text x="108" y="18" text-anchor="middle" class="pill-txt">Go</text>
+    <rect x="142" width="60" height="28" rx="6" class="pill-bg"/><text x="172" y="18" text-anchor="middle" class="pill-txt">Rust</text>
+    <rect x="212" width="102" height="28" rx="6" class="pill-bg"/><text x="263" y="18" text-anchor="middle" class="pill-txt">TypeScript</text>
+    <rect x="324" width="102" height="28" rx="6" class="pill-bg"/><text x="375" y="18" text-anchor="middle" class="pill-txt">JavaScript</text>
+    <rect x="436" width="44" height="28" rx="6" class="pill-bg"/><text x="458" y="18" text-anchor="middle" class="pill-txt">C</text>
+    <rect x="490" width="60" height="28" rx="6" class="pill-bg"/><text x="520" y="18" text-anchor="middle" class="pill-txt">Bash</text>
+  </g>
+
+  <text x="632" y="34" class="cat cat-e">02 // AI &amp; AGENT INFRA</text>
+  <g transform="translate(632, 48)">
+    <rect width="108" height="28" rx="6" class="pill-bg"/><text x="54" y="18" text-anchor="middle" class="pill-txt">MCP Servers</text>
+    <rect x="118" width="124" height="28" rx="6" class="pill-bg"/><text x="180" y="18" text-anchor="middle" class="pill-txt">ESP32 TinyML</text>
+    <rect x="252" width="128" height="28" rx="6" class="pill-bg"/><text x="316" y="18" text-anchor="middle" class="pill-txt">Token Audits</text>
+    <rect x="390" width="144" height="28" rx="6" class="pill-bg"/><text x="462" y="18" text-anchor="middle" class="pill-txt">Prompt Security</text>
+  </g>
+
+  <text x="32" y="122" class="cat cat-v">03 // SECURITY &amp; OPS</text>
+  <g transform="translate(32, 136)">
+    <rect width="118" height="28" rx="6" class="pill-bg"/><text x="59" y="18" text-anchor="middle" class="pill-txt">HTTP Proxying</text>
+    <rect x="128" width="140" height="28" rx="6" class="pill-bg"/><text x="198" y="18" text-anchor="middle" class="pill-txt">Secret Redaction</text>
+    <rect x="278" width="116" height="28" rx="6" class="pill-bg"/><text x="336" y="18" text-anchor="middle" class="pill-txt">Supply-Chain</text>
+    <rect x="404" width="76" height="28" rx="6" class="pill-bg"/><text x="442" y="18" text-anchor="middle" class="pill-txt">Docker</text>
+    <rect x="490" width="60" height="28" rx="6" class="pill-bg"/><text x="520" y="18" text-anchor="middle" class="pill-txt">Linux</text>
+  </g>
+
+  <text x="632" y="122" class="cat cat-s">04 // SYSTEMS &amp; WEB</text>
+  <g transform="translate(632, 136)">
+    <rect width="102" height="28" rx="6" class="pill-bg"/><text x="51" y="18" text-anchor="middle" class="pill-txt">Proxmox VE</text>
+    <rect x="112" width="102" height="28" rx="6" class="pill-bg"/><text x="163" y="18" text-anchor="middle" class="pill-txt">Next.js 15</text>
+    <rect x="224" width="84" height="28" rx="6" class="pill-bg"/><text x="266" y="18" text-anchor="middle" class="pill-txt">React 19</text>
+    <rect x="318" width="88" height="28" rx="6" class="pill-bg"/><text x="362" y="18" text-anchor="middle" class="pill-txt">A2 Cloud</text>
+    <rect x="416" y="0" width="118" height="28" rx="6" class="pill-bg"/><text x="475" y="18" text-anchor="middle" class="pill-txt">Git / CI/CD</text>
+  </g>
+</svg>

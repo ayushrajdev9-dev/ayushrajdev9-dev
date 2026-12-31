@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 62" width="1200" height="62" role="img" aria-label="A2 Node Active — Ayush Rajdev — MIT Licensed">
+  <defs>
+    <linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.1"/>
+    </linearGradient>
+    <style>
+      .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 1.5px; fill: #94A3B8; }
+      .hi { fill: #22D3EE; font-weight: 700; }
+      .ok { fill: #34D399; font-weight: 700; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+  <rect width="1200" height="62" rx="12" fill="#05080F" stroke="#1E2E42" stroke-width="1.25"/>
+  <rect x="0" y="0" width="1200" height="1.5" fill="url(#fline)"/>
+  <circle cx="34" cy="31" r="4" fill="#34D399" class="pulse"/>
+  <text x="50" y="35" class="t"><tspan class="ok">A2 NODE ACTIVE</tspan>  ·  CODING &amp; CALISTHENICS DAILY  ·  INDIA</text>
+  <text x="1166" y="35" text-anchor="end" class="t"><tspan class="hi">AYUSH RAJDEV</tspan>  //  MIT  //  2026</text>
+</svg>

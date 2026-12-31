@@ -1,172 +1,104 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=true&width=780&height=115&lines=%E2%9A%A1+SYSTEM+ONLINE%3A+AYUSH+RAJDEV+%5BA2%5D;%F0%9F%9B%A1%EF%B8%8F+CYBERSECURITY+%7C+FULL-STACK+%7C+AGENT+INFRA;%F0%9F%A7%A0+ZERO-DEPENDENCY+TOOLS+%7C+A2+CLOUD+ECOSYSTEM;%F0%9F%92%AA+CODING+%26+CALISTHENICS+DAILY+%7C+ZERO+BLOAT" alt="Futuristic Typing Header" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hud-hero-light.svg" />
+  <img alt="Ayush Rajdev [A2] — Cybersecurity, Full-Stack, Agent Infra &amp; Bare-Metal AI" src="./assets/hud-hero-dark.svg" width="100%" />
+</picture>
 
 <p align="center">
-  <a href="https://a2cloud.qzz.io"><img src="https://img.shields.io/badge/A2_Cloud-00F0FF?style=for-the-badge&logo=cloudflare&logoColor=black&labelColor=0a0a0f" alt="A2 Cloud" /></a>
-  <a href="https://ayushrajdev9-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-00FF66?style=for-the-badge&logo=githubpages&logoColor=black&labelColor=0a0a0f" alt="Portfolio" /></a>
-  <a href="https://ayush6909.dev"><img src="https://img.shields.io/badge/ayush6909.dev-FF0055?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0f" alt="Personal Domain" /></a>
-  <a href="mailto:ayushrajdev9@gmail.com"><img src="https://img.shields.io/badge/Comm_Uplink-7928CA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" alt="Email" /></a>
+  <a href="https://a2cloud.qzz.io"><img src="https://img.shields.io/badge/A2_CLOUD-a2cloud.qzz.io-070C15?style=for-the-badge&labelColor=22D3EE&logo=cloudflare&logoColor=05080F" alt="A2 Cloud" /></a>
+  <a href="https://ayushrajdev9-dev.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-live_site-070C15?style=for-the-badge&labelColor=34D399&logo=githubpages&logoColor=05080F" alt="Portfolio" /></a>
+  <a href="https://ayush6909.dev"><img src="https://img.shields.io/badge/DOMAIN-ayush6909.dev-070C15?style=for-the-badge&labelColor=38BDF8&logo=googlechrome&logoColor=05080F" alt="ayush6909.dev" /></a>
+  <a href="mailto:ayushrajdev9@gmail.com"><img src="https://img.shields.io/badge/UPLINK-email-070C15?style=for-the-badge&labelColor=A78BFA&logo=gmail&logoColor=05080F" alt="Email" /></a>
 </p>
 
-</div>
+<br />
 
-```text
-╔═══════════════════════════════════════════════════════════════════════════════════════╗
-║  OPERATOR     : Ayush Rajdev [A2]                      LOCATION : India (UTC+05:30)   ║
-║  HANDLE       : @ayushrajdev9-dev                      STATUS   : [ ONLINE / MIT ]    ║
-║  CLASS        : Cybersecurity · Full-Stack · Agent Infra · Calisthenics               ║
-║  CORE ENGINE  : Go · Python · Rust · TypeScript · C · Linux · Docker                  ║
-║  FLAGSHIPS    : wiretrace · tracepoint · a2ui-skills · A2 Cloud Ecosystem             ║
-║  DIRECTIVE    : Zero dependencies. Offline-first. Maximum signal, zero bloat.         ║
-╚═══════════════════════════════════════════════════════════════════════════════════════╝
-```
-
----
-
-### ⚡ Neural & Systems Arsenal
-
-```yaml
-CORE_LANGUAGES:   Python · Go · Rust · TypeScript · JavaScript · C · Bash
-AI_AGENT_INFRA:   MCP Servers · Runtime Debugging · Token Auditing · Lock Coordination · UI Skills
-SECURITY_AND_OPS: HTTP Traffic Proxying · Secret Redaction · Supply-Chain Diffs · Proxmox · Linux · Docker
-WEB_AND_SYSTEMS:  Full-Stack Dev · Next.js · React · A2 Cloud · Bare-Metal & Embedded AI (ESP32)
-```
-
----
-
-### 🛸 Featured Cyber Deployments
+### // FLAGSHIP SYSTEMS
 
 <table>
   <tr>
-    <th width="30%">Project Matrix</th>
-    <th width="52%">Telemetry &amp; Mission Brief</th>
-    <th width="18%">Core Tech</th>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/wiretrace"><b>🕵️ wiretrace</b></a>
-      <br /><sub>HTTP Security Proxy</sub>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/wiretrace"><strong><code>01</code> wiretrace</strong></a> &nbsp;·&nbsp; <sub><code>Go</code> · <code>MCP</code> · <code>Sec</code></sub><br /><br />
       Agent-native HTTP traffic proxy, secret-redacted recorder, passive security auditor, replay engine, and MCP server in pure Go.
     </td>
-    <td><code>Go</code> <code>MCP</code> <code>Sec</code></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/tracepoint"><strong><code>02</code> tracepoint</strong></a> &nbsp;·&nbsp; <sub><code>Python</code> · <code>MCP</code> · <code>Zero-Dep</code></sub><br /><br />
+      Headless live runtime debugger and crash-snapshot MCP server for AI coding agents with built-in secret redaction.
+    </td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/tracepoint"><b>🔬 tracepoint</b></a>
-      <br /><sub>Runtime Debugger MCP</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/a2llm"><strong><code>03</code> a2llm</strong></a> &nbsp;·&nbsp; <sub><code>C</code> · <code>Python</code> · <code>ESP32</code></sub><br /><br />
+      From-scratch decoder-only Transformer (34K–14.5M arch, trained checkpoints up to 1M params) with an int8 inference engine for ESP32 / S3 / C3.
     </td>
-    <td>
-      Headless live runtime debugger and crash-snapshot MCP server for AI coding agents. Zero dependencies, secret redaction built in.
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/a2ui-skills"><strong><code>04</code> a2ui-skills</strong></a> &nbsp;·&nbsp; <sub><code>Skills</code> · <code>Python</code> · <code>MIT</code></sub><br /><br />
+      Anti-slop UI design skill pack (<code>a2ui</code>, <code>a2ui-audit</code>, <code>a2ui-tokens</code>) for Antigravity, Claude Code, Codex, and Cursor.
     </td>
-    <td><code>Python</code> <code>MCP</code></td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/a2ui-skills"><b>🎨 a2ui-skills</b></a>
-      <br /><sub>Anti-Slop UI Pack</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/mcp-budget"><strong><code>05</code> mcp-budget</strong></a> &nbsp;·&nbsp; <sub><code>Python</code> · <code>MCP</code> · <code>CI</code></sub><br /><br />
+      Token-cost and context-bloat auditor for MCP server tool schemas. Enforces <code>--max-tokens</code> limits before tools crowd your prompt.
     </td>
-    <td>
-      UI design skill pack (<code>a2ui</code>, <code>a2ui-audit</code>, <code>a2ui-tokens</code>) for Antigravity, Claude Code, Codex, and Cursor with a zero-dep installer.
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/agent-guard"><strong><code>06</code> agent-guard</strong></a> &nbsp;·&nbsp; <sub><code>Python</code> · <code>AppSec</code> · <code>Zero-Dep</code></sub><br /><br />
+      Scans and sanitizes <code>.claude/settings.local.json</code>, <code>.mcp.json</code>, <code>.cursor</code>, and <code>.gemini</code> for leaked keys and risky allow-rules.
     </td>
-    <td><code>Skills</code> <code>Python</code></td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/mcp-budget"><b>📊 mcp-budget</b></a>
-      <br /><sub>Context-Bloat Auditor</sub>
-    </td>
-    <td>
-      Token-cost and context-bloat auditor for MCP server tool schemas. Enforces <code>--max-tokens</code> budgets in CI before tools crowd your prompt.
-    </td>
-    <td><code>Python</code> <code>MCP</code></td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/agent-guard"><b>🛡️ agent-guard</b></a>
-      <br /><sub>Agent Config Scanner</sub>
-    </td>
-    <td>
-      Scans and sanitizes <code>.claude/settings.local.json</code>, <code>.mcp.json</code>, <code>.cursor</code>, and <code>.gemini</code> for leaked API keys and risky allow-rules.
-    </td>
-    <td><code>Python</code> <code>Sec</code></td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/agent-lease"><b>🔒 agent-lease</b></a>
-      <br /><sub>Multi-Agent Lock Engine</sub>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/agent-lease"><strong><code>07</code> agent-lease</strong></a> &nbsp;·&nbsp; <sub><code>Python</code> · <code>CLI</code> · <code>Zero-Dep</code></sub><br /><br />
       Atomic TTL file-lock coordinator so parallel Claude Code, Codex, OpenCode, and Antigravity sessions never collide.
     </td>
-    <td><code>Python</code> <code>CLI</code></td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/pve-lab"><b>🖥️ pve-lab</b></a>
-      <br /><sub>Containerized Hypervisor</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushrajdev9-dev/pve-lab"><strong><code>08</code> pve-lab</strong></a> &nbsp;·&nbsp; <sub><code>Shell</code> · <code>Docker</code> · <code>LXC</code></sub><br /><br />
+      Run Proxmox VE inside Docker and LXC containers for disposable homelab and security testbeds.
     </td>
-    <td>
-      Run Proxmox VE inside Docker and LXC containers for fast, disposable homelab and security testing environments.
-    </td>
-    <td><code>Shell</code> <code>Docker</code></td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://a2cloud.qzz.io"><b>☁️ A2 Cloud</b></a>
-      <br /><sub>Production Ecosystem</sub>
-    </td>
-    <td>
-      Live cloud platform and ecosystem built and maintained under A2, paired with the <a href="https://ayushrajdev9-dev.github.io">live developer portfolio</a>.
-    </td>
-    <td><code>Cloud</code> <code>Web</code></td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ayushrajdev9-dev/a2llm"><b>🧠 a2llm</b></a>
-      <br /><sub>Bare-Metal Neural Core</sub>
-    </td>
-    <td>
-      From-scratch decoder-only Transformer exploring lightweight inference on ESP32 microcontrollers.
-    </td>
-    <td><code>C</code> <code>ESP32</code></td>
   </tr>
 </table>
 
----
+<br />
 
-### 🔐 Security &amp; Developer CLI Arsenal
+### // SECURITY &amp; DEV CLI SUITE
 
-| Module | Function | Mode |
+| Module | Function | Profile |
 | :--- | :--- | :--- |
-| [**redactswap**](https://github.com/ayushrajdev9-dev/redactswap) | Reversible secret and PII redactor for ChatGPT, Claude, LLM prompts, and logs | `Zero-Dep · Offline` |
-| [**lockdiff**](https://github.com/ayushrajdev9-dev/lockdiff) | Cross-ecosystem lockfile diff and supply-chain risk auditor (`npm`, `pip`, `cargo`, `go`) | `Zero-Dep · MIT` |
-| [**envlint**](https://github.com/ayushrajdev9-dev/envlint) | `.env` contract validator and `.env.example` drift checker for Docker and CI/CD | `Zero-Dep · MIT` |
+| [**redactswap**](https://github.com/ayushrajdev9-dev/redactswap) | Reversible secret and PII redactor for LLM prompts, clipboard, and logs | `Zero-Dep · Offline` |
+| [**lockdiff**](https://github.com/ayushrajdev9-dev/lockdiff) | Cross-ecosystem lockfile diff and supply-chain auditor (`npm`, `pip`, `cargo`, `go`) | `Zero-Dep · MIT` |
+| [**envlint**](https://github.com/ayushrajdev9-dev/envlint) | `.env` contract validator and `.env.example` drift checker for Docker and CI | `Zero-Dep · MIT` |
 | [**portdoc**](https://github.com/ayushrajdev9-dev/portdoc) | Local listening port, PID, and dev-server inspector with safe `--dry-run` cleanup | `Zero-Dep · MIT` |
 | [**cmdexplain**](https://github.com/ayushrajdev9-dev/cmdexplain) | Offline shell command risk scorer and flag explainer before hitting Enter | `Zero-Dep · Offline` |
 
----
+<br />
 
-### 📊 Live Grid Diagnostics
+### // ARSENAL MATRIX
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hud-stack-light.svg" />
+  <img alt="Technical Arsenal Matrix: Languages, AI &amp; Agent Infra, Security &amp; Ops, Systems &amp; Web" src="./assets/hud-stack-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+### // TELEMETRY &amp; ACTIVITY
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hud-telemetry-light.svg" />
+  <img alt="Grid Telemetry: 15 public repos, 14 stars, 18+ contributions, Python / C / Go / Shell / HTML" src="./assets/hud-telemetry-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushrajdev9-dev&theme=tokyonight&hide_border=true&background=0A0A0F&ring=00F0FF&fire=FF0055&currStreakLabel=00F0FF" alt="GitHub Streak Diagnostics" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=ayushrajdev9-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0F&title_color=00F0FF&icon_color=FF0055&text_color=9CA3AF" alt="GitHub System Diagnostics" width="49%" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushrajdev9-dev&hide_border=true&border_radius=12&background=05080F&stroke=1E2E42&ring=22D3EE&fire=34D399&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" alt="GitHub Contribution Streak" width="52%" />
 </div>
 
----
+<br />
 
-### 🛰️ Transmission Uplink
-
-<p align="center">
-  <a href="https://github.com/ayushrajdev9-dev"><img src="https://img.shields.io/badge/GITHUB-ayushrajdev9--dev-00F0FF?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
-  <a href="https://ayushrajdev9-dev.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-ayushrajdev9--dev.github.io-00FF66?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://a2cloud.qzz.io"><img src="https://img.shields.io/badge/A2_CLUSTER-a2cloud.qzz.io-FF0055?style=for-the-badge&logo=cloudflare&logoColor=white" alt="A2 Cloud" /></a>
-  <a href="mailto:ayushrajdev9@gmail.com"><img src="https://img.shields.io/badge/COMM_LINK-ayushrajdev9%40gmail.com-7928CA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<div align="center">
-  <sub><code>[ TERMINAL SECURE // A2 NODE ACTIVE // 2026 ]</code></sub>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hud-footer-light.svg" />
+  <img alt="A2 Node Active — Ayush Rajdev — MIT Licensed" src="./assets/hud-footer-dark.svg" width="100%" />
+</picture>
